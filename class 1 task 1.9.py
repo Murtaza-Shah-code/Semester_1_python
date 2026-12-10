@@ -1,0 +1,8 @@
+name=input("What is your name: ")
+profession = input("What is yoyur profession: ")
+city= input ("What is the name  of yoyur city: ")
+print("=== Business Card === ")
+print(f"Name: {name}")
+print(f"Profession: {profession}")
+print(f"City: {city}")
+print("==================================")

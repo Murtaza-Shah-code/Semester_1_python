@@ -1,0 +1,7 @@
+a = input().strip()
+s = a.split(";")
+s.reverse()
+s.remove(" ")
+q = "/".join(s)
+w = q.strip("/")
+print(w)
